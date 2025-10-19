@@ -1,3 +1,11 @@
+# Sprint 0
+
+Documentación asociada al Sprint 0, desarrollado entre el 02/10/2025 al 08/10/2025.
+Se incluyen los informenes de Sprint Review y Sprint Retrospective.
+
+---
+
+
 ## Sprint Review
 
 Durante este primer sprint, centrado en la **organización del equipo** y la **definición del backlog inicial**, hemos trabajado en los siguientes aspectos:
@@ -19,11 +27,11 @@ Durante este primer sprint, centrado en la **organización del equipo** y la **d
 -  **Distribución del trabajo:**  
   El trabajo se distribuyó equitativamente entre todos los integrantes del equipo, destinando más personas a las tareas de mayor complejidad.
 
----
 
  **Conclusión:**  
 En general, consideramos que este sprint ha sido **productivo y bien organizado**, ya que permitió **establecer las bases del proyecto**, definir roles claros y **mejorar la comunicación interna** del equipo.
 
+---
 
 ## Sprint Retrospective
 
@@ -39,7 +47,6 @@ Además, logramos crear un **logo representativo de la marca del producto** y un
 También nos ajustamos correctamente al **tiempo establecido para el speech (2 minutos)**, demostrando organización y capacidad de síntesis.  
 Finalmente, la planificación de **tareas cortas y efectivas** permitió mantener un ritmo de trabajo constante y evitar acumulaciones o bloqueos.
 
----
 
 ### ¿Qué no salió bien en el Sprint 0?
 
@@ -48,7 +55,6 @@ Aunque el trabajo general fue muy positivo, identificamos algunos aspectos a mej
 - En ciertos momentos hubo **poca previsión en los tiempos de entrega** de materiales gráficos.  
 - Se podría **reforzar la documentación del proceso** para facilitar el seguimiento del progreso individual y grupal.
 
----
 
 ### ¿Qué mejoras vamos a implementar en el próximo sprint?
 
@@ -60,7 +66,6 @@ Para el próximo sprint planeamos:
 - **Continuar con la estrategia de tareas cortas**, añadiendo una pequeña revisión al final de cada una para asegurar la calidad.  
 - **Revisar y mejorar los materiales visuales** desde las etapas más tempranas del sprint.
 
----
 
  **Conclusión:**  
 Este sprint sentó una base sólida de colaboración, organización y creatividad. Con los ajustes planificados, esperamos aumentar la eficiencia y calidad del trabajo en los próximos sprints.
