@@ -1,71 +1,81 @@
 # Sprint 1
 
-Documentación asociada al Sprint 1, desarrollado entre el 02/10/2025 al 08/10/2025.
-Se incluyen los informes de Sprint Review y Sprint Retrospective.
+Documentación asociada al Sprint 1, desarrollado entre el 09/10/2025 al 22/10/2025.
+Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospective.
 
 ---
 
+## Sprint Planning
+
+Para el sprint 1 hemos seleccionado las siguientes tareas de usuario:  
+(Aparecen con la misma numeración y estructura que en el Sprint 0, subdivididas en tareas)
+
+---
+
+**Historia 1 - Tarea 1**
+Descripción: Como equipo, queremos redactar el *Sprint Review* y el *Sprint Retrospective* del sprint 0, dejando constancia de los avances y conclusiones obtenidas.  
+Estimación: 0.5 horas  
+Criterios de aceptación: El documento debe incluir los apartados de aciertos, errores y mejoras, redactados con claridad y con formato adecuado para la wiki.  
+Motivo de selección: Es fundamental documentar los resultados del sprint anterior para mantener la trazabilidad del proyecto y facilitar la planificación del siguiente.
+
+**Historia 1 - Tarea 2** 
+Descripción: Como equipo, queremos redactar y estructurar la *wiki* del proyecto con la información actualizada del sprint.  
+Estimación: 0.25 horas  
+Criterios de aceptación: La wiki debe incluir las secciones de organización del equipo, tareas realizadas y próximos objetivos.  
+Motivo de selección: Mantener una documentación clara y accesible permite al equipo y a terceros entender el estado del proyecto.
+
+**Historia 1 - Tarea 3**
+Descripción: Como equipo, queremos redefinir los requisitos y funciones concisas del producto **ISA - Home**, para centrar el desarrollo en los puntos más relevantes.  
+Estimación: 0.5 horas  
+Criterios de aceptación: Se debe crear una lista clara de requisitos funcionales priorizados, con una descripción breve de cada función.  
+Motivo de selección: Alinear las funcionalidades con los objetivos reales del proyecto y evitar desviaciones en futuras implementaciones.
+
+**Historia 1 - Tarea 4** 
+Descripción: Como diseñador del producto, quiero crear un **mockup visual** de la aplicación *ISA - Home* para mostrar la interfaz y su flujo básico.  
+Estimación: 2 horas  
+Criterios de aceptación: El mockup debe incluir las pantallas principales del producto, con una estética coherente y estructura lógica.  
+Motivo de selección: Disponer de una referencia visual facilitará el desarrollo posterior y la comprensión del producto por parte del equipo.
+
+**Historia 1 - Tarea 5**  
+Descripción: Como equipo, queremos buscar **argumentos sólidos** frente a las críticas recibidas en el debate anterior, para reforzar la defensa del proyecto.  
+Estimación: 1 hora  
+Criterios de aceptación: Se deben recopilar al menos tres argumentos bien fundamentados y consensuados por el grupo.  
+Motivo de selección: Preparar una defensa argumental mejora la presentación del proyecto y fortalece la cohesión del equipo.
+
+**Historia 1 - Tarea 6**
+Descripción: Como equipo, queremos preparar la **presentación visual** y el **speech** final del sprint, ajustándonos al tiempo límite establecido.  
+Estimación: 1 hora  
+Criterios de aceptación: La presentación debe durar un máximo de 2 minutos, estar visualmente organizada y representar el trabajo realizado durante el sprint.  
+Motivo de selección: Comunicar los avances del sprint de manera clara y profesional es clave para la evaluación del progreso del equipo.
+
+---
 
 ## Sprint Review
 
-Durante este primer sprint, centrado en la **organización del equipo** y la **definición del backlog inicial**, hemos trabajado en los siguientes aspectos:
 
-- **Definición de roles:**  
-  Se asignaron las principales figuras del equipo:  
-  **Pablo Alonso Romero** (Scrum Master), **Marina Triviño de las Heras** (Product Owner) y **Álvaro Ferreño Iglesias** (GitHub Expert).
-
-- **Especificación de tareas:**  
-  Bajo la supervisión del Product Owner, se detallaron algunas tareas iniciales.  
-  Sin embargo, al no disponer todavía del repositorio GitHub, no fue posible registrarlas formalmente.
-
--  **Reuniones y comunicación:**  
-  Se realizaron varias reuniones para definir los requisitos iniciales del proyecto, utilizando los grupos de **WhatsApp** y **Discord** como canales principales de comunicación.
-
-- **Seguimiento del trabajo:**  
-  Aunque no se llevaron a cabo daily meetings formales, el equipo mantuvo un contacto constante para resolver dudas y coordinar el avance de las tareas.
-
--  **Distribución del trabajo:**  
-  El trabajo se distribuyó equitativamente entre todos los integrantes del equipo, destinando más personas a las tareas de mayor complejidad.
-
-
- **Conclusión:**  
-En general, consideramos que este sprint ha sido **productivo y bien organizado**, ya que permitió **establecer las bases del proyecto**, definir roles claros y **mejorar la comunicación interna** del equipo.
 
 ---
 
 ## Sprint Retrospective
 
-### ¿Qué salió bien en el Sprint 0?
-
-Durante este sprint hemos trabajado de forma **muy coordinada y eficiente**.  
-El **reparto de tareas** se realizó equitativamente, lo que permitió avanzar sin sobrecargar a ningún miembro del equipo.  
-Elegimos una **idea original y útil**, que generó interés y motivación entre todos.
-
-La **comunicación** fue fluida y constante, tanto durante las reuniones como en los debates, donde se presentaron argumentos sólidos y se fomentó un excelente trabajo en equipo.  
-Además, logramos crear un **logo representativo de la marca del producto** y una **presentación visual atractiva** que ayudó a explicar el trabajo de forma clara y profesional.
-
-También nos ajustamos correctamente al **tiempo establecido para el speech (2 minutos)**, demostrando organización y capacidad de síntesis.  
-Finalmente, la planificación de **tareas cortas y efectivas** permitió mantener un ritmo de trabajo constante y evitar acumulaciones o bloqueos.
+### ¿Qué salió bien en el Sprint 1?
 
 
-### ¿Qué no salió bien en el Sprint 0?
 
-Aunque el trabajo general fue muy positivo, identificamos algunos aspectos a mejorar:
-- Faltó **anticipación en algunas tareas visuales** y una **definición más detallada de responsabilidades** desde el inicio.  
-- En ciertos momentos hubo **poca previsión en los tiempos de entrega** de materiales gráficos.  
-- Se podría **reforzar la documentación del proceso** para facilitar el seguimiento del progreso individual y grupal.
+### ¿Qué no salió bien en el Sprint 1?
+
 
 
 ### ¿Qué mejoras vamos a implementar en el próximo sprint?
 
 Para el próximo sprint planeamos:
 
--  **Establecer un calendario claro de entregas parciales**, especialmente para tareas de diseño y presentación.  
--  **Registrar con mayor precisión las tareas** en la herramienta de gestión (GitHub, Trello, etc.) para mejorar la trazabilidad.  
--  **Fomentar la comunicación fluida**, manteniendo reuniones breves y efectivas.  
-- **Continuar con la estrategia de tareas cortas**, añadiendo una pequeña revisión al final de cada una para asegurar la calidad.  
-- **Revisar y mejorar los materiales visuales** desde las etapas más tempranas del sprint.
+-
+-
+-
+-
+-
 
 
  **Conclusión:**  
-Este sprint sentó una base sólida de colaboración, organización y creatividad. Con los ajustes planificados, esperamos aumentar la eficiencia y calidad del trabajo en los próximos sprints.
+
