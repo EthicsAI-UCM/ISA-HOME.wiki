@@ -1,7 +1,7 @@
 # Sprint 0
 
 Documentación asociada al Sprint 0, desarrollado entre el 02/10/2025 al 08/10/2025.
-Se incluyen los informenes de Sprint Review y Sprint Retrospective.
+Se incluyen los informes de Sprint Review y Sprint Retrospective.
 
 ---
 
