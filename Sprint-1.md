@@ -10,8 +10,6 @@ Se incluyen los informes de Sprint Planning, Sprint Review y Sprint Retrospectiv
 Para el sprint 1 hemos seleccionado las siguientes tareas de usuario:  
 (Aparecen con la misma numeración y estructura que en el Sprint 0, subdivididas en tareas)
 
----
-
 **Historia 1 - Tarea 1**
 Descripción: Como equipo, queremos redactar el *Sprint Review* y el *Sprint Retrospective* del sprint 0, dejando constancia de los avances y conclusiones obtenidas.  
 Estimación: 0.5 horas  
