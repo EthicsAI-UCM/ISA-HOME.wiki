@@ -182,26 +182,39 @@ Para el **Sprint 3**, el equipo planifica centrarse en la parte técnica del pro
 
 ---
 
-## Sprint Retrospective
+## Sprint Retrospective (Sprint 2)
 
 ### ¿Qué salió bien en el Sprint 2?
 
+Durante este sprint, el equipo ha logrado avanzar significativamente en la documentación y preparación del proyecto:
 
+* **Documentación y Wiki:** Se completó con éxito la actualización de la wiki y la mejora del README (Tareas 2 y 3), lo que facilita la comprensión del proyecto por parte del equipo y terceros.
+* **Gobernanza y Normativas:** La creación de los archivos `LICENSE`, `CODE_OF_CONDUCT`, `CONTRIBUTING`, y los formularios de `bug_report` y `feature_request` (Tarea 4), estableciendo bases claras para la colaboración y la transparencia.
+* **Modelo de Negocio:** Se definió el modelo de negocio basado en software libre y se comparó con alternativas, evaluando riesgos de lock-in (Tarea 5).
+* **Identidad de Marca:** Se definió una propuesta de logo y nombre, junto con una breve guía de estilo (Tarea 6), lo que ayuda a consolidar la identidad visual del proyecto.
+* **Gestión de Riesgos y Ética:** La elaboración de la tabla de riesgos (Tarea 8) y las líneas rojas del proyecto (Tarea 9) fortalecen la planificación y la responsabilidad ética del equipo.
+* **Rendición de Cuentas y Presentación:** Se diseñó un sistema de rendición de cuentas (Tarea 12) y se preparó un speech para la presentación del Sprint 2 (Tarea 13).
+* **Consolidación de Resultados:** El documento final del sprint (Tarea 14) integró todos los avances y decisiones.
 
 ### ¿Qué no salió bien en el Sprint 2?
 
+A pesar del progreso, se identificaron algunos puntos de mejora:
 
+* **Planificación del Sprint Anterior:** No se pudo realizar el Sprint Planning, Review y Retrospective del Sprint 1 al inicio del Sprint 2, afectando la organización y el flujo de trabajo inicial.
+* **Desarrollo de ISA-Home v2:** La Tarea 15, que consistía en definir la versión 2 de ISA-Home para resolver problemas como subir escaleras, no se completó por falta de tiempo. Este objetivo se trasladará al próximo sprint.
+* **Estimación y Priorización:** Algunas tareas tomaron más tiempo del esperado, lo que requirió ajustes durante el sprint.
 
 ### ¿Qué mejoras vamos a implementar en el próximo sprint?
 
-Para el próximo sprint planeamos:
+Para el próximo sprint (Sprint 3), nos enfocaremos en:
 
--
--
--
--
--
+* **Mejorar la Organización del Equipo:** Asegurar que el Sprint Planning, Review y Retrospective se realicen puntualmente al inicio de cada sprint.
+* **Completar ISA-Home v2:** Definir e implementar la segunda versión del producto, priorizando la inclusión y la resolución de problemas pendientes.
+* **Gestión de Tareas y Estimaciones:** Ajustar estimaciones y dividir tareas complejas en subtareas para mejorar el seguimiento y la eficiencia.
+* **Mantener la Documentación Actualizada:** Integrar la actualización de la wiki y los documentos clave dentro del flujo de trabajo del sprint.
 
+### Conclusión
 
- **Conclusión:**  
+El Sprint 2 ha sido clave para consolidar la documentación, gobernanza y preparación del proyecto. Aunque algunos objetivos, como la definición de ISA-Home v2, quedaron pendientes, el equipo ha sentado bases sólidas para continuar con el desarrollo y mejorar la organización en futuros sprints. La implementación de las mejoras identificadas permitirá un avance más eficiente en el Sprint 3.
+
 
