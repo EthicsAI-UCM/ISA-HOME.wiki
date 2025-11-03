@@ -200,7 +200,7 @@ Durante este sprint, el equipo ha logrado avanzar significativamente en la docum
 
 A pesar del progreso, se identificaron algunos puntos de mejora:
 
-* **Planificación del Sprint Anterior:** No se pudo realizar el Sprint Planning, Review y Retrospective del Sprint 1 al inicio del Sprint 2, afectando la organización y el flujo de trabajo inicial.
+* **Planificación del Sprint Anterior:** No se pudo realizar el Sprint Review y Retrospective del Sprint 1 al inicio del Sprint 2, y tampoco el Sprint Planing del sprint 2, afectando la organización y el flujo de trabajo inicial.
 * **Desarrollo de ISA-Home v2:** La Tarea 15, que consistía en definir la versión 2 de ISA-Home para resolver problemas como subir escaleras, no se completó por falta de tiempo. Este objetivo se trasladará al próximo sprint.
 * **Estimación y Priorización:** Algunas tareas tomaron más tiempo del esperado, lo que requirió ajustes durante el sprint.
 
@@ -208,7 +208,7 @@ A pesar del progreso, se identificaron algunos puntos de mejora:
 
 Para el próximo sprint (Sprint 3), nos enfocaremos en:
 
-* **Mejorar la Organización del Equipo:** Asegurar que el Sprint Planning, Review y Retrospective se realicen puntualmente al inicio de cada sprint.
+* **Mejorar la Organización del Equipo:** Asegurar que el Sprint Planning se realice puntualmente al inicio de cada sprint.
 * **Completar ISA-Home v2:** Definir e implementar la segunda versión del producto, priorizando la inclusión y la resolución de problemas pendientes.
 * **Gestión de Tareas y Estimaciones:** Ajustar estimaciones y dividir tareas complejas en subtareas para mejorar el seguimiento y la eficiencia.
 * **Mantener la Documentación Actualizada:** Integrar la actualización de la wiki y los documentos clave dentro del flujo de trabajo del sprint.
