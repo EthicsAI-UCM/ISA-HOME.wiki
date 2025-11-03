@@ -91,13 +91,94 @@ Para el sprint 2 hemos seleccionado las siguientes tareas de usuario:
 - Descripción: Como equipo, queremos redactar el documento de entrega final del Sprint 2, integrando todos los avances, decisiones y resultados obtenidos durante el sprint.
 - Estimación: 1.5 horas
 - Criterios de aceptación: El documento debe incluir un resumen de las tareas completadas, justificaciones, conclusiones y enlaces a los materiales en GitHub.
--Motivo de selección: Consolidar la documentación garantiza la trazabilidad del proyecto y facilita la evaluación del trabajo por parte de los tutores.
+- Motivo de selección: Consolidar la documentación garantiza la trazabilidad del proyecto y facilita la evaluación del trabajo por parte de los tutores.
+
+**Tarea 15**
+- Descripción: Definir la versión 2 de nuestro producto para resolver problemas como el subir las escaleras.
+- Estimación: 2 horas
+- Criterios de aceptación: El documento debe incluir un resumen de las nuevas especificaciones y mejoras del producto.
+- Motivo de selección: Consolidar la inclusividad del producto y evitar quejas por parte de la contraparte.
 
 ---
 
 ## Sprint Review
 
+### 1. Objetivo del Sprint
 
+El objetivo principal del Sprint 2 fue consolidar la documentación y la estructura ética, legal y visual del proyecto **ISA - Home**. Esto incluyó definir las licencias aplicables, el modelo de negocio, los límites éticos y los riesgos del proyecto, así como establecer protocolos de emergencia y sistemas de rendición de cuentas. Además, se completaron las tareas de comunicación visual, documentación general y preparación de la presentación final del sprint.
+
+---
+
+### 2. Tareas Planeadas (Sprint Backlog)
+
+Durante el Sprint 2 se planificaron las siguientes tareas:
+
+* **Tarea 1:** Redactar el *Sprint Review* y el *Sprint Retrospective* del Sprint 1.  
+* **Tarea 2:** Redactar y estructurar la *wiki* del proyecto con la información actualizada del sprint.  
+* **Tarea 3:** Mejorar el archivo *README* del repositorio.  
+* **Tarea 4:** Crear y subir los archivos *LICENSE*, *CODE_OF_CONDUCT* y *CONTRIBUTING*, incluyendo los formularios de *bug_report* y *feature_request*.  
+* **Tarea 5:** Definir el modelo de negocio del proyecto *ISA - Home* basado en software libre.  
+* **Tarea 6:** Definir la identidad de marca (nombre, logo y guía mínima de uso).  
+* **Tarea 7:** Detallar las licencias aplicadas a cada componente del proyecto.  
+* **Tarea 8:** Crear una tabla de riesgos con al menos 8 riesgos clasificados.  
+* **Tarea 9:** Definir las líneas rojas del proyecto.  
+* **Tarea 10:** Definir un sistema de emergencias.  
+* **Tarea 11:** Evaluar la plausibilidad del proyecto.  
+* **Tarea 12:** Diseñar el sistema de rendición de cuentas.  
+* **Tarea 13:** Preparar y ensayar la presentación final (*speech* del Sprint 2).  
+* **Tarea 14:** Redactar el documento de entrega final del Sprint 2.
+* **Tarea 15:** Definir la versión 2 del producto "ISA - Home".
+
+---
+
+### 3. Tareas Completadas
+
+El equipo completó satisfactoriamente todas las tareas planificadas menos la Tarea 15 (versión 2 del producto), debido probablemente a la falta de tiempo o a una mala gestión de este.  
+Algunas tareas, como la definición del modelo de negocio (T5) y la guía de identidad de marca (T6), requirieron iteraciones adicionales, pero se entregaron en el tiempo estimado.  
+El *speech* final (T13) y la documentación consolidada (T14) cerraron el sprint de forma coherente con los objetivos iniciales.
+
+---
+
+### 4. Demostración del Incremento
+
+Durante la revisión del sprint, el equipo presentó los siguientes resultados:
+
+* **Documentación y Wiki (T1, T2, T14):**  
+  Se actualizaron y estructuraron los documentos de *Sprint Review*, *Retrospective* y la *wiki* general del proyecto, garantizando coherencia y trazabilidad.  
+
+* **Archivos de Gobernanza (T3, T4, T7):**  
+  Se mejoró el *README* y se añadieron los archivos *LICENSE*, *CODE_OF_CONDUCT* y *CONTRIBUTING*, con formularios estandarizados para reportes y solicitudes.  
+  Además, se detallaron las licencias aplicadas a cada componente (código, datos y documentación).
+
+* **Modelo de Negocio y Licencias (T5, T7):**  
+  Se definió un modelo de negocio sostenible basado en software libre, comparado con tres modelos alternativos y analizando riesgos de *lock-in*.  
+
+* **Identidad y Ética (T6, T9):**  
+  Se propuso una identidad visual (nombre, logo y guía mínima de estilo) y se establecieron líneas rojas éticas para el desarrollo del proyecto.  
+
+* **Gestión de Riesgos y Emergencias (T8, T10, T11, T12):**  
+  Se creó una tabla de riesgos con clasificación por gravedad y probabilidad, un protocolo de emergencia con responsables definidos, un análisis de plausibilidad tecnológica y un sistema de rendición de cuentas con mecanismos de revisión y reparación.
+
+* **Presentación Final (T13):**  
+  Se realizó el *speech* de cierre del sprint (2-3 minutos), con participación equilibrada de todo el equipo, resumiendo avances, decisiones y justificaciones.
+
+---
+
+### 5. Feedback y Discusión
+
+* La documentación (wiki, README y archivos de gobernanza) fue bien recibida por su claridad y estructura.  
+* El modelo de negocio basado en software libre fue valorado positivamente por su coherencia con los objetivos éticos del proyecto.  
+* La definición de riesgos, límites y sistemas de emergencia aportó solidez al planteamiento general.  
+* Se detectó la necesidad de profundizar más en la parte técnica del producto en el siguiente sprint (versión funcional y mejoras del prototipo "vesrión 2").
+
+---
+
+### 6. Próximos Pasos
+
+Para el **Sprint 3**, el equipo planifica centrarse en la parte técnica del proyecto, abordando:
+
+* El desarrollo y mejora funcional del producto *ISA - Home* (versión 2).  
+* La integración de los elementos definidos (identidad, licencias, modelo de negocio) en el prototipo técnico.  
 
 ---
 
