@@ -145,7 +145,7 @@ Durante la revisión con el Product Owner y stakeholders se destacó:
 
 ---
 
-#·# 6. Próximos Pasos
+### 6. Próximos Pasos
 
 Para los próximos sprints se identificaron los siguientes pasos:
 
