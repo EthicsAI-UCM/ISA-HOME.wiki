@@ -89,9 +89,8 @@ Todas las tareas fueron completadas con éxito dentro del tiempo estimado.
 El equipo ha completado todos los entregables previstos:
 
 - Plantilla estructurada y finalizada de la Model Card.  
-- Integración completa del feedback y justificación de decisiones.  
-- Redacción profesional de las secciones 1 y 2.  
-- Tres anexos técnicos completos en PDF, con contenido detallado.  
+- Integración completa del feedback y justificación de decisiones.   
+- Anexos técnicos completos en PDF, con contenido detallado.  
 - README final con enlaces visibles y estructura clara.  
 - Revisión final del proyecto, respetando límite de páginas y formato profesional.
 
@@ -104,7 +103,7 @@ La documentación final está organizada, coherente y lista para evaluación.
 El incremento principal de este sprint consiste en:
 
 - **Model Card final en formato profesional**, estructurada en 5 páginas y cumpliendo todos los requisitos del profesor.  
-- **Tres anexos técnicos exhaustivos** que profundizan en datos, sesgos y gobernanza.  
+- **Anexos técnicos exhaustivos** que profundizan en datos, sesgos y gobernanza.  
 - **Repositorio GitHub completamente preparado**, con enlaces claros, estructura final y documentación accesible.
 
 Este sprint consolida todo el trabajo del cuatrimestre y presenta el proyecto en su versión más madura.
