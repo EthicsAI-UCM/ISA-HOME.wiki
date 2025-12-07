@@ -59,40 +59,113 @@ Para el Sprint 4 hemos seleccionado las siguientes tareas de usuario:
 
 ---
 
-## Sprint Review  
+# Sprint Review
 
-### 1. Objetivo del Sprint  
-…
+### 1. Objetivo del Sprint
 
-### 2. Tareas Planeadas (Sprint Backlog)  
-…
-
-### 3. Trabajo Completado  
-…
-
-### 4. Demostración del Incremento  
-…
-
-### 5. Feedback Recibido  
-…
-
-### 6. Próximos Pasos  
-…
+El objetivo principal del Sprint 4 fue completar la **Model Card final**, crear los **Anexos obligatorios** y preparar el repositorio para la **entrega definitiva del proyecto**. Este sprint estaba orientado al cierre total del cuatrimestre: integrar el feedback del profesor, consolidar todo el trabajo anterior y presentar una documentación profesional, coherente y transparente.
 
 ---
 
-## Sprint Retrospective  
+### 2. Tareas Planeadas (Sprint Backlog)
 
-### ¿Qué ha ido bien durante el Sprint?  
-- …
+Durante el Sprint 4 se planificaron las siguientes tareas:
 
-### ¿Qué no ha ido tan bien?  
-- …
+* **Tarea 1:** Crear la plantilla oficial de la *Model Card*.  
+* **Tarea 2:** Integrar el feedback de sprints anteriores en la Model Card.  
+* **Tarea 3:** Redactar las secciones 1 y 2 de la Model Card.  
+* **Tarea 4:** Elaborar el *Anexo 1: Datos, métricas y privacidad*.  
+* **Tarea 5:** Elaborar el *Anexo 2: Sesgos y equidad*.  
+* **Tarea 6:** Elaborar el *Anexo 3: Gobernanza y riesgos*.  
+* **Tarea 7:** Preparar el README final con enlaces al repositorio.  
+* **Tarea 8:** Revisión final de formato, coherencia y límite de páginas.
 
-### ¿Qué podemos mejorar para el siguiente sprint?  
-- …
+Todas las tareas fueron completadas con éxito dentro del tiempo estimado.
 
-### Conclusión general del Sprint  
-…
+---
+
+### 3. Trabajo Completado
+
+El equipo ha completado todos los entregables previstos:
+
+- Plantilla estructurada y finalizada de la Model Card.  
+- Integración completa del feedback y justificación de decisiones.  
+- Redacción profesional de las secciones 1 y 2.  
+- Tres anexos técnicos completos en PDF, con contenido detallado.  
+- README final con enlaces visibles y estructura clara.  
+- Revisión final del proyecto, respetando límite de páginas y formato profesional.
+
+La documentación final está organizada, coherente y lista para evaluación.
+
+---
+
+### 4. Demostración del Incremento
+
+El incremento principal de este sprint consiste en:
+
+- **Model Card final en formato profesional**, estructurada en 5 páginas y cumpliendo todos los requisitos del profesor.  
+- **Tres anexos técnicos exhaustivos** que profundizan en datos, sesgos y gobernanza.  
+- **Repositorio GitHub completamente preparado**, con enlaces claros, estructura final y documentación accesible.
+
+Este sprint consolida todo el trabajo del cuatrimestre y presenta el proyecto en su versión más madura.
+
+---
+
+### 5. Feedback Recibido
+
+Durante la revisión interna, se destacó:
+
+- La excelente coordinación del equipo durante todas las semanas del sprint.  
+- La mejora notable en la consistencia del documento final.  
+- La capacidad de integrar feedback previo sin retrasos.  
+- La calidad profesional del resultado final.
+
+No se identificaron requerimientos adicionales ni correcciones críticas.
+
+---
+
+### 6. Próximos Pasos
+
+Dado que este sprint cierra el proyecto, los siguientes pasos son:
+
+- Preparar la presentación y el debate final.  
+- Revisar nuevamente la Model Card antes de la entrega, por si surgiera algún cambio menor.  
+- Asegurar que el repositorio permanezca accesible y actualizado.  
+
+---
+
+# Sprint Retrospective (Sprint 4)
+
+### ¿Qué salió bien en el Sprint 4?
+
+- **Organización ejemplar del equipo:** Ha sido el sprint mejor coordinado de todo el cuatrimestre.  
+- **Gestión del tiempo:** Cada miembro completó su parte dentro del tiempo estimado.  
+- **Distribución eficiente del trabajo:** Las tareas se asignaron según capacidades y se ejecutaron sin retrasos.  
+- **Calidad del resultado final:** La Model Card y los Anexos alcanzan un nivel profesional, coherente y maduro.  
+- **Cierre sólido del proyecto:** Se ha logrado un documento completo, claro y totalmente listo para ser evaluado.
+
+---
+
+### ¿Qué no salió tan bien?
+
+- Se identificaron pequeñas dificultades iniciales para unificar el estilo de escritura entre secciones, aunque se resolvió en la revisión final.  
+- Algunos anexos requerían más profundidad de la esperada, ajustándose sobre la marcha.
+
+---
+
+### ¿Qué podemos mejorar para futuros sprints?
+
+- Mantener la metodología usada en este sprint, ya que ha demostrado ser la más efectiva.  
+- Continuar revisando entregables de forma incremental para evitar ajustes de última hora.  
+- Reforzar una guía de estilo común para que la documentación sea homogénea desde el inicio.
+
+---
+
+### Conclusión general del Sprint
+
+El Sprint 4 ha sido el sprint más eficiente, ordenado y exitoso del proyecto.  
+El equipo ha demostrado una gran capacidad de coordinación, ha cumplido con todas las tareas planificadas y ha cerrado el proyecto con un documento final claro, riguroso y completamente alineado con los requisitos del profesor.
+
+El proyecto ISA-Home PRO queda finalizado con un resultado del que el equipo está satisfecho y que refleja adecuadamente todo el trabajo realizado durante el cuatrimestre.
 
 ---
